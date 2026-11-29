@@ -3,7 +3,8 @@
   "packages": [
     "ruby@4.0.9",
     "libyaml.dev",
-    "git@latest"
+    "git@latest",
+    "bash@latest",
   ],
   "shell": {
     "init_hook": [
