@@ -93,7 +93,6 @@ jobs:
 
   test:
     executor: approvals-executor
-    parallelism: 3
     steps:
       - browser-tools/install-browser-tools
       - attach_workspace:
